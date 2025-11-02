@@ -1,0 +1,12 @@
+{
+  "name": "cricket-website-full",
+  "version": "1.0.0",
+  "description": "Full Node.js cricket website with tabs and mock API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
